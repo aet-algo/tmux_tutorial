@@ -137,6 +137,13 @@ tmux attach-session -t trading
 
 ---
 
+ **Killing or deleting a specific session:**
+
+```
+tmux kill-session -t trading
+
+```
+---
  ## ⚡ Pro Tip: Automate the Setup
 
  Instead of typing these commands manually every time your server reboots, you can create a single Bash script named `start_trading.sh`.
